@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="골프대회 일정 앱(com.parkjeongjun.golfcalendar) 개인정보 처리방침">
+  <title>개인정보 처리방침 · 골프대회 일정</title>
+  <style>
+    :root {
+      --green-900: #06402a;
+      --green-700: #0b6b3a;
+      --green-50: #f0f8f3;
+      --ink: #14211a;
+      --ink-2: #33463b;
+      --muted: #5f7066;
+      --line: #dfe8e1;
+      --bg: #eef3ee;
+      --surface: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px 40px;
+    }
+    header {
+      margin: 0 -16px 18px;
+      padding: 28px 22px 24px;
+      background: linear-gradient(150deg, #0a5a35 0%, #0f7a45 60%, #149052 100%);
+      color: #fff;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.92;
+    }
+    .summary {
+      background: var(--green-50);
+      border: 1px solid #cfe5d6;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      font-size: 15px;
+      color: var(--ink-2);
+    }
+    .summary strong { color: var(--green-900); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 10px rgba(10, 40, 24, 0.04);
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--green-900);
+      letter-spacing: -0.01em;
+    }
+    section p, section li {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      color: var(--ink-2);
+    }
+    section p:last-child, section ul:last-child { margin-bottom: 0; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--green-700); font-weight: 700; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: #f1f5f2;
+      border-radius: 5px;
+      padding: 1px 5px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 8px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>개인정보 처리방침</h1>
+      <p>골프대회 일정 (com.parkjeongjun.golfcalendar) · 시행일 2026년 12월 20일</p>
+    </header>
+
+    <div class="summary">
+      <strong>'골프대회 일정'은 이용자의 개인정보를 수집하지 않습니다.</strong><br>
+      회원가입·로그인·계정이 없으며, 알림 설정과 내려받은 일정 데이터는 이용자 기기 안에만 저장됩니다.
+    </div>
+
+    <section>
+      <h2>1. 수집하는 개인정보</h2>
+      <p>앱은 회원가입, 로그인, 계정이 없으며 이름·전화번호·이메일·위치·연락처 등 어떠한 개인정보도 수집·저장·전송하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>2. 기기 안에만 저장되는 정보</h2>
+      <p>앱은 다음 정보를 이용자 기기의 로컬 저장소에만 저장합니다. 외부 서버로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+      <ul>
+        <li>이용자가 '🔔 알림 켜기'를 누른 대회의 식별자 목록</li>
+        <li>최신 일정 자동 업데이트로 내려받은 공개 대회 일정 데이터의 임시 저장본</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 일정 자동 업데이트</h2>
+      <p>앱은 최신 대회 일정을 보여드리기 위해 공개된 일정 파일(<code>https://raw.githubusercontent.com/kpga322/golf-calendar-data/main/events.json</code>)만 내려받습니다. 이 요청에는 이용자의 개인정보가 포함되지 않으며, 내려받은 일정 데이터도 기기 안에만 저장됩니다.</p>
+      <p>일정 파일은 GitHub의 공개 저장소에서 제공됩니다. 파일을 내려받는 과정에서 접속에 필요한 기본 정보(IP 주소 등)가 GitHub에 전달될 수 있으며, 이는 GitHub의 개인정보 처리방침을 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 알림</h2>
+      <p>예약된 마감 알림은 기기 운영체제의 로컬 알림 기능으로 기기 안에서만 울립니다. 서버 푸시, 광고, 분석 도구, 제3자 SDK를 사용하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 외부 링크</h2>
+      <p>'신청 페이지 열기' 또는 '공식 출처 보기'를 누르면 각 단체의 공식 홈페이지(외부 브라우저)로 이동합니다. 이동한 외부 사이트에서의 정보 처리는 해당 단체의 개인정보 처리방침을 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 앱 권한</h2>
+      <ul>
+        <li><b>알림 표시</b>(<code>POST_NOTIFICATIONS</code>) — 마감 알림 표시 (Android 13+), 알림을 켤 때 요청</li>
+        <li><b>정확한 알람</b>(<code>SCHEDULE_EXACT_ALARM</code>) — 예약한 시각(오전 9시)에 알림이 정확히 울리도록 사용 (Android 12+)</li>
+        <li><b>인터넷</b>(<code>INTERNET</code>) — 공개 일정 파일 내려받기와 외부 공식 페이지 열기에만 사용</li>
+        <li>알림 플러그인이 재부팅 후 예약 알림을 복원하기 위해 <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code> 권한을 함께 선언합니다.</li>
+      </ul>
+      <p>위치, 연락처, 카메라, 저장공간 등 다른 권한은 요청하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>7. 아동의 개인정보</h2>
+      <p>앱은 아동을 포함한 어떠한 이용자의 개인정보도 수집하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>8. 문의</h2>
+      <p>개인정보 처리방침에 관한 문의: <a href="mailto:kpga322@gmail.com">kpga322@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>9. 변경</h2>
+      <p>본 방침이 변경되면 앱 화면 및 스토어 등록 정보를 통해 안내합니다.</p>
+    </section>
+
+    <footer>
+      골프대회 일정 (com.parkjeongjun.golfcalendar) · 앱 버전 1.1.0<br>
+      시행일 2026년 12월 20일
+    </footer>
+  </div>
+</body>
+</html>
